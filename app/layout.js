@@ -2,7 +2,7 @@ import Script from 'next/script';
 import './globals.css';
 
 export const metadata = {
-  title: "Velvet Bloom Beauty | Luxury Parlour",
+  title: "Chandra's Parlour | Luxury Beauty",
   description: "Luxury beauty treatments tailored just for you at Chandra's Parlour.",
 };
 

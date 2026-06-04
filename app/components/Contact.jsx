@@ -80,9 +80,9 @@ export default function Contact() {
             <hr className="gold-divider ms-0" style={{ margin: '0 0 1.5rem' }} />
             <div className="d-flex flex-column gap-3 mb-4">
               {[
-                { icon: 'bi-geo-alt-fill',   label: 'Address', value: '123 Lotus Avenue, Beauty District, Chennai 600001' },
-                { icon: 'bi-telephone-fill', label: 'Phone',   value: '+91 98765 43210' },
-                { icon: 'bi-clock-fill',     label: 'Hours',   value: 'Mon – Sat: 10:00 AM – 7:00 PM\nSunday: By Appointment' },
+                { icon: 'bi-geo-alt-fill',   label: 'Address', value: 'Sarathas Complex, P.C.Patti, Theni - 625531' },
+                { icon: 'bi-telephone-fill', label: 'Phone',   value: '+91 96881 33016' },
+                { icon: 'bi-clock-fill',     label: 'Hours',   value: 'Mon – Sat: 10:00 AM – 8:00 PM\nSunday to Saturday' },
               ].map(item => (
                 <div className="d-flex gap-3" key={item.label}>
                   <i className={`bi ${item.icon}`} style={{ color: 'var(--gold)', fontSize: '1.1rem', marginTop: '2px', flexShrink: 0 }} />

@@ -3,23 +3,41 @@ import { useEffect, useRef } from 'react';
 
 const plans = [
   {
-    tier: 'Basic',
-    price: '$49',
-    items: ['Brow shaping & mapping', 'Upper lip wax', 'Skin consultation', 'Aftercare guide', 'Follow-up advice'],
+    tier: 'Basic Beautician Class',
+    items: [
+      'Introduction to beauty & grooming',
+      'Skin care basics & facial techniques',
+      'Eyebrow threading & shaping',
+      'Basic waxing & hair removal',
+      'Manicure & pedicure fundamentals',
+      'Certificate of completion',
+    ],
     popular: false,
     premium: false,
   },
   {
-    tier: 'Popular',
-    price: '$99',
-    items: ['Lash lift & tint', 'Brow shaping', 'Hydrating mini facial', 'Rose lip treatment', 'Complimentary touch-up'],
+    tier: 'Advance Class',
+    items: [
+      'Advanced facial & skin treatments',
+      'Lash lift, tint & brow design',
+      'HD & airbrush makeup techniques',
+      'Nail art & nail extension training',
+      'Bridal makeup & styling',
+      'Certificate of completion',
+    ],
     popular: true,
     premium: false,
   },
   {
-    tier: 'Premium',
-    price: '$189',
-    items: ['Cosmetic brow design', 'Luxury full facial', 'Full manicure & nail art', 'Personal beauty plan', 'Priority booking'],
+    tier: 'Aroma Beautician Class',
+    items: [
+      'Introduction to aromatherapy',
+      'Essential oils & their skin benefits',
+      'Aroma facial & body treatments',
+      'Relaxation & stress-relief techniques',
+      'Aroma skin brightening & tightening',
+      'Certificate of completion',
+    ],
     popular: false,
     premium: true,
   },
@@ -47,13 +65,13 @@ export default function Pricing() {
       <div className="container py-4">
         <div className="text-center mb-5 fade-up">
           <p style={{ color: 'var(--gold)', fontWeight: 700, fontSize: '0.78rem', letterSpacing: '3px', textTransform: 'uppercase', fontFamily: 'var(--font-body)' }}>
-            Choose Your Edit
+            Beautician Courses
           </p>
-          <h2 className="section-heading mb-3">Pricing Plans</h2>
+          <h2 className="section-heading mb-3">Our Classes</h2>
           <hr className="gold-divider" />
         </div>
 
-        <div className="row row-cols-1 row-cols-md-3 g-4 justify-content-center align-items-center">
+        <div className="row row-cols-1 row-cols-md-3 g-4 justify-content-center align-items-stretch">
           {plans.map((plan, i) => (
             <div className="col fade-up" key={i}>
               <div className={`card price-card border-0 h-100 ${plan.popular ? 'popular' : ''}`} style={{ border: `${plan.popular ? '2px' : '1px'} solid var(--gold)` }}>
@@ -64,14 +82,24 @@ export default function Pricing() {
                       <span className="popular-badge">⭐ Most Popular</span>
                     </div>
                   )}
-                  <h3 className="plan-name mb-1">{plan.tier}</h3>
-                  <div className="price-amount mb-3">{plan.price}</div>
+                  <h3 className="plan-name mb-3" style={{
+                    fontFamily: 'var(--font-display)',
+                    fontStyle: 'italic',
+                    fontWeight: 700,
+                    fontSize: 'clamp(1.3rem, 2.5vw, 1.7rem)',
+                    background: 'linear-gradient(90deg, var(--violet), var(--gold))',
+                    WebkitBackgroundClip: 'text',
+                    WebkitTextFillColor: 'transparent',
+                    backgroundClip: 'text',
+                    letterSpacing: '0.5px',
+                    lineHeight: 1.2,
+                  }}>{plan.tier}</h3>
                   <ul className="price-list flex-grow-1 mb-4">
                     {plan.items.map((item, j) => (
                       <li key={j}><span className="price-check">✓</span>{item}</li>
                     ))}
                   </ul>
-                  <a href="#contact" className="btn btn-gold w-100 py-2 rounded-pill">Book Now</a>
+                  <a href="#contact" className="btn btn-gold w-100 py-2 rounded-pill">Enquire Now</a>
                 </div>
               </div>
             </div>

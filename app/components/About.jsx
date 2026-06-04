@@ -24,21 +24,42 @@ export default function About() {
         <div className="row align-items-center g-5">
           <div className="col-lg-5 text-center fade-up">
             <div className="d-flex flex-column align-items-center gap-3">
-              <div className="profile-ring">CP</div>
+              <div className="profile-ring" style={{ width: 'clamp(260px, 75vw, 420px)', height: 'clamp(260px, 75vw, 420px)' }}>
+                <img
+                  src="/logo.jpg"
+                  alt="Chandra's Parlour"
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    borderRadius: '50%',
+                  }}
+                />
+              </div>
               <span
-                className="badge rounded-pill px-4 py-2"
-                style={{ background: 'var(--violet)', border: '1px solid var(--gold)', fontFamily: 'var(--font-body)', fontWeight: 700, letterSpacing: '1.5px', fontSize: '0.78rem' }}
+                style={{
+                  background: 'linear-gradient(90deg, #2E1065, #7B2CBF, #D4AF37, #7B2CBF, #2E1065)',
+                  border: '1px solid rgba(212,175,55,0.5)',
+                  borderRadius: '999px',
+                  padding: '8px 24px',
+                  fontFamily: 'var(--font-heading)',
+                  fontStyle: 'italic',
+                  letterSpacing: '1.5px',
+                  fontSize: '1rem',
+                  color: '#fff',
+                  boxShadow: '0 4px 20px rgba(123,44,191,0.35), inset 0 1px 0 rgba(255,255,255,0.15)',
+                }}
               >
                 ✦ Expert Beauty Therapist ✦
               </span>
             </div>
           </div>
 
-          <div className="col-lg-7 fade-up" style={{ transitionDelay: '0.15s' }}>
-            <p style={{ color: 'var(--gold)', fontWeight: 700, fontSize: '0.78rem', letterSpacing: '3px', textTransform: 'uppercase', fontFamily: 'var(--font-body)' }}>
+          <div className="col-lg-7 fade-up text-center text-lg-start" style={{ transitionDelay: '0.15s' }}>
+            <p style={{ color: 'var(--gold)', fontFamily: 'var(--font-display)', fontStyle: 'italic', fontWeight: 700, fontSize: '1.1rem', letterSpacing: '4px' }}>
               About Me
             </p>
-            <h2 className="font-display fst-italic fw-bold mb-3" style={{ color: 'var(--violet)', fontSize: 'clamp(2rem, 4vw, 3.2rem)', lineHeight: 1.1 }}>
+            <h2 style={{ fontFamily: 'var(--font-display)', fontStyle: 'italic', fontWeight: 700, color: 'var(--violet)', fontSize: 'clamp(2rem, 4vw, 3.2rem)', lineHeight: 1.1 }} className="mb-3">
               Hi, I'm Your Beauty Expert
             </h2>
             <hr className="gold-divider ms-0" style={{ margin: '0 0 1.4rem' }} />
