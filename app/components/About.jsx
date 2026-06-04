@@ -64,7 +64,7 @@ export default function About() {
             </h2>
             <hr className="gold-divider ms-0" style={{ margin: '0 0 1.4rem' }} />
             <p className="font-body mb-4" style={{ color: 'rgba(45,45,45,0.82)', lineHeight: 1.85, fontSize: '1rem' }}>
-              At Chandra's Parlour, beauty is crafted with passion and precision. I specialise in
+              At Chandra's Parlour, beauty is crafted with passion and love. I specialise in
               meticulous brow design, transformative lash lifts, and the delicate art of cosmetic
               tattooing — each treatment tailored to complement your unique features. My studio
               upholds the highest hygiene standards, using only premium products in a calm, serene
